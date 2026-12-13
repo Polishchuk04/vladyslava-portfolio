@@ -30,7 +30,7 @@ export default function App() {
               <a className="link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-          <img className="portrait" src="/images/portrait.jpg" alt="Portrait of Vladyslava Polishchuk" width={480} height={440} />
+          <img className="portrait" src="/images/portrait.jpg" alt="Portrait of Vladyslava Polishchuk" width={340} height={400} />
         </section>
 
         <section className="work" id="work">
