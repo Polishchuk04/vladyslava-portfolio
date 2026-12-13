@@ -21,7 +21,7 @@ export default function App() {
         <section className="hero">
           <div className="hero-text">
             <p className="eyebrow">UI/UX Designer · Based in London</p>
-            <h1>Making feature-rich digital products easier to navigate</h1>
+            <h1>Making feature-rich digital<br /> products easier to navigate</h1>
             <p className="lead">
               I help product teams create intuitive interfaces, simplify user journeys and bring ideas to life through interactive prototypes.
             </p>

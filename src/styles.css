@@ -18,11 +18,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 .header { display: flex; align-items: center; justify-content: space-between; height: 84px; }
 .brand { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
 .nav { display: flex; align-items: center; gap: 39px; font-size: 16px; }
-.btn-outline { padding: 11px 11px; border: 1px solid var(--accent); border-radius: 6px; }
+.btn-outline { margin-left: -6px; padding: 11px 11px; border: 1px solid var(--accent); border-radius: 6px; }
 
 .hero { display: grid; grid-template-columns: 1fr 480px; gap: 100px; align-items: center; padding-top: 48px; padding-bottom: 66px; }
 .eyebrow { margin: 0 0 24px; font-size: 17px; }
-h1 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 62px; line-height: 1.17; letter-spacing: -0.03em; color: var(--accent); max-width: 700px; }
+h1 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 60px; line-height: 1.2; letter-spacing: -0.035em; color: var(--accent); max-width: 760px; }
 .lead { margin: 28px 0 0; max-width: 640px; font-size: 21px; line-height: 1.55; }
 .actions { display: flex; align-items: center; gap: 24px; margin-top: 28px; }
 .btn-solid { padding: 10px 12px; background: var(--accent-solid); color: #fff; border-radius: 6px; font-size: 16px; }
@@ -30,18 +30,19 @@ h1 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 62px; li
 .link.small { font-size: 15px; }
 .portrait { width: 480px; height: 440px; object-fit: cover; border-radius: 12px; }
 
-.work { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 40px; }
-.work-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+.work { border-top: 1px solid var(--line); padding-top: 20px; padding-bottom: 40px; }
+.work-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 18px; }
 h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: var(--accent); }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .cards img { border-radius: 6px; aspect-ratio: 1230 / 411; object-fit: cover; }
-.card-title { display: block; margin-top: 12px; font-size: 18px; }
+.card-title { display: block; color: var(--ink); margin-top: 12px; font-size: 18px; }
 
 @media (max-width: 1000px) {
   .header, main { padding-inline: 24px; }
   .hero { grid-template-columns: 1fr; gap: 40px; }
   .portrait { width: 100%; height: auto; aspect-ratio: 480 / 440; }
   h1 { font-size: 40px; }
+  h1 br { display: none; }
   .cards { grid-template-columns: 1fr; }
   .nav { gap: 16px; }
   .nav a:not(.btn-outline):not(:first-child) { display: none; }
